@@ -28,7 +28,7 @@ Blenderissä rakennetaan 3D-malli ja katsotaan sitä Blenderin omalla renderöij
 
 ## 2. Työkalut: npm ja Vite
  
-Ennen kuin siirrytään itse Three.js:ään, tutustutaan kahteen työkaluun, joita nykyaikainen front end -kehitys käyttää lähes aina: **npm**:ään ja **Viteen**. Ne eivät liity 3D-grafiikkaan, mutta tulevat vastaan jokaisessa JavaScript-projektissa, joten niiden oppiminen kannattaa.
+Ennen kuin siirrytään itse Three.js:ään, tutustutaan kahteen työkaluun, joita nykyaikainen front end -kehitys käyttää lähes aina: **npm**:ään ja **Viteen**. Ne eivät liity 3D-grafiikkaan, mutta tulevat vastaan jokaisessa JavaScript-projektissa, joten niiden oppiminen kannattaa. **Mahdolliset koodiesimerkit on tehty sillä oletuksella, että käytössä on Vite**.
 
  
 ### 2.1 npm
